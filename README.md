@@ -466,22 +466,12 @@ cd logistics-engine
 ```
 
 ### 2. Configure the backend
-
-Copy the example env file and fill in your values:
-
+Copy the example config and fill in your credentials:
 ```bash
-cd backend
-cp .env.example .env
+cp backend/src/main/resources/application.properties.example \
+   backend/src/main/resources/application.properties
 ```
-
-Edit `.env` with your actual credentials:
-DB_URL=jdbc:postgresql://db.YOUR_PROJECT.supabase.co:5432/postgres
-DB_USERNAME=postgres
-DB_PASSWORD=your_supabase_password
-JWT_SECRET=your_256_bit_hex_secret
-JWT_EXPIRATION=86400000
-GOOGLE_CLIENT_ID=your_google_client_id
-GOOGLE_CLIENT_SECRET=your_google_client_secret
+Edit `application.properties` with your actual Supabase, JWT, and Google OAuth values.
 
 > To generate a JWT secret:
 > ```bash
